@@ -300,22 +300,10 @@
 
   <script>
     (() => {
-      const riders = ["Alex", "Sam", "Lucía", "Mateo", "Nora", "Leo", "Inés"];
+      const riders = ["Olivia", "Kike", "Javi", "Mateo", "David Maño", "David", "Dio", "Miguel"];
       const colors = ["#c4f36a", "#78c8ff", "#f2a76e", "#d99aff", "#ff7d8c", "#65dfc0", "#f4d36c"];
       const storageKey = "pedalx-rides-v1";
-      const demoRides = [
-        { rider: "Alex", route: "Vuelta al embalse", date: "2026-10-24", distance: 32.5, elevation: 420, duration: 95, speed: 20.5 },
-        { rider: "Sam", route: "Vuelta al embalse", date: "2026-10-24", distance: 32.5, elevation: 420, duration: 102, speed: 19.1 },
-        { rider: "Lucía", route: "Vuelta al embalse", date: "2026-10-24", distance: 32.5, elevation: 420, duration: 98, speed: 19.9 },
-        { rider: "Mateo", route: "Vuelta al embalse", date: "2026-10-24", distance: 32.5, elevation: 420, duration: 88, speed: 22.2 },
-        { rider: "Nora", route: "Vuelta al embalse", date: "2026-10-24", distance: 32.5, elevation: 420, duration: 108, speed: 18.1 },
-        { rider: "Leo", route: "Vuelta al embalse", date: "2026-10-24", distance: 32.5, elevation: 420, duration: 92, speed: 21.2 },
-        { rider: "Inés", route: "Vuelta al embalse", date: "2026-10-24", distance: 32.5, elevation: 420, duration: 100, speed: 19.5 },
-        { rider: "Alex", route: "Vuelta al embalse", date: "2026-10-17", distance: 30, elevation: 390, duration: 91, speed: 19.8 },
-        { rider: "Alex", route: "Camino del pinar", date: "2026-10-10", distance: 25.8, elevation: 510, duration: 82, speed: 18.9 },
-        { rider: "Lucía", route: "Camino del pinar", date: "2026-10-10", distance: 25.8, elevation: 510, duration: 86, speed: 18 },
-        { rider: "Mateo", route: "Camino del pinar", date: "2026-10-10", distance: 25.8, elevation: 510, duration: 78, speed: 19.8 }
-      ];
+      const demoRides = [];
       const metricInfo = {
         distance: { label: "Distancia", unit: "km", digits: 1 },
         elevation: { label: "Elevación", unit: "m", digits: 0 },
